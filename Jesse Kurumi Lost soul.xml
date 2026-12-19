@@ -1,0 +1,2417 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2025-08-20 02:50 AM
+5.0.272.1028398 (1028398)
+057ad18 (6 Agu 2025 16.54.50)
+-->
+<scene title="Jesse Kurumi Lost soul" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="16115" fps="60" modifiedTime="1755633051395" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/audio/media/1000200929" filename="lost soul down.mp3" title="lost soul down.mp3" type="audio/mpeg" duration="28840000" size="4430366" infoUpdated="1755632936847" />
+  <media uri="content://media/external/images/media/1000209979" type="image/png" duration="0" orientation="0" infoUpdated="1755632936847" width="0" height="0" />
+  <media uri="content://media/external/images/media/1000209980" type="image/png" duration="0" orientation="0" infoUpdated="1755632936847" width="0" height="0" />
+  <media uri="content://media/external/video/media/1000109621" filename="quality_restoration_20250420092009859.mp4" title="quality_restoration_20250420092009859.mp4" type="video/mp4" duration="2167000" size="3006191" fps="0.30" orientation="0" infoUpdated="1755632936847" width="944" height="1232" />
+  <media uri="content://media/external/video/media/1000179743" filename="15-10x-RIFE-RIFE4.6-239.8fps_1.mp4" title="15-10x-RIFE-RIFE4.6-239.8fps_1.mp4" type="video/mp4" duration="292000" size="880967" fps="2.40" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179740" filename="13-10x-RIFE-RIFE4.6-239.8fps.mp4" title="13-10x-RIFE-RIFE4.6-239.8fps.mp4" type="video/mp4" duration="84000" size="176749" fps="2.38" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179738" filename="8-10x-RIFE-RIFE4.6-239.7602fps_2.mp4" title="8-10x-RIFE-RIFE4.6-239.7602fps_2.mp4" type="video/mp4" duration="668000" size="1218312" fps="2.40" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179728" filename="6-10x-RIFE-RIFE4.6-239.8fps_1.mp4" title="6-10x-RIFE-RIFE4.6-239.8fps_1.mp4" type="video/mp4" duration="209000" size="372857" fps="2.39" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179760" filename="23-10x-RIFE-RIFE4.6-239.7602fps.mp4" title="23-10x-RIFE-RIFE4.6-239.7602fps.mp4" type="video/mp4" duration="167000" size="122154" fps="2.40" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179766" filename="7-10x-RIFE-RIFE4.6-239.7602fps_1.mp4" title="7-10x-RIFE-RIFE4.6-239.7602fps_1.mp4" type="video/mp4" duration="126000" size="309092" fps="2.38" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179771" filename="18-10x-RIFE-RIFE4.6-239.7602fps.mp4" title="18-10x-RIFE-RIFE4.6-239.7602fps.mp4" type="video/mp4" duration="334000" size="586100" fps="2.40" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179767" filename="13-10x-RIFE-RIFE4.6-239.7602fps.mp4" title="13-10x-RIFE-RIFE4.6-239.7602fps.mp4" type="video/mp4" duration="167000" size="256573" fps="2.40" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179783" filename="5-10x-RIFE-RIFE4.6-239.7602fps.mp4" title="5-10x-RIFE-RIFE4.6-239.7602fps.mp4" type="video/mp4" duration="251000" size="505149" fps="2.39" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179764" filename="12-10x-RIFE-RIFE4.6-239.7602fps_1.mp4" title="12-10x-RIFE-RIFE4.6-239.7602fps_1.mp4" type="video/mp4" duration="418000" size="1114759" fps="2.39" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179763" filename="11-10x-RIFE-RIFE4.6-239.8fps.mp4" title="11-10x-RIFE-RIFE4.6-239.8fps.mp4" type="video/mp4" duration="84000" size="157930" fps="2.38" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/video/media/1000179751" filename="6-10x-RIFE-RIFE4.6-239.8fps.mp4" title="6-10x-RIFE-RIFE4.6-239.8fps.mp4" type="video/mp4" duration="292000" size="569398" fps="2.40" orientation="0" infoUpdated="1755632936847" width="1920" height="1080" />
+  <media uri="content://media/external/images/media/1000209981" type="image/png" duration="0" orientation="0" infoUpdated="1755632936847" width="0" height="0" />
+  <media uri="content://media/external/images/media/1000209982" type="image/png" duration="0" orientation="0" infoUpdated="1755632936847" width="0" height="0" />
+  <bookmark t="5808" />
+  <bookmark t="6508" />
+  <bookmark t="7275" />
+  <bookmark t="8008" />
+  <bookmark t="8758" />
+  <bookmark t="9525" />
+  <bookmark t="10225" />
+  <bookmark t="10975" />
+  <bookmark t="11725" />
+  <bookmark t="12458" />
+  <bookmark t="13208" />
+  <bookmark t="13925" />
+  <bookmark t="14691" />
+  <bookmark t="15475" />
+  <bookmark t="5791" />
+  <bookmark t="6491" />
+  <bookmark t="7258" />
+  <bookmark t="7991" />
+  <bookmark t="8741" />
+  <bookmark t="9508" />
+  <bookmark t="10208" />
+  <bookmark t="10958" />
+  <bookmark t="11708" />
+  <bookmark t="12441" />
+  <bookmark t="13191" />
+  <bookmark t="13908" />
+  <bookmark t="14675" />
+  <bookmark t="1891" />
+  <bookmark t="2891" />
+  <bookmark t="4408" />
+  <audio id="12359275" label="lost soul down.mp3" startTime="0" endTime="16115" src="content://media/external/audio/media/1000200929" outTime="16115" mediaFillMode="fill" />
+  <shape id="12368027" label="Date_A_Live_V-E1-1080p.mp4" startTime="0" endTime="1899" fillType="media" fillImage="content://media/external/images/media/1000209979" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="2.222222,2.222222" />
+    </transform>
+    <gain value="0.000000" />
+    <property name="size" type="vec2" value="440.000000,247.500000" />
+  </shape>
+  <shape id="12368030" label="Date_A_Live_V-E1-1080p.mp4" startTime="1750" endTime="2899" fillType="media" fillImage="content://media/external/images/media/1000209980" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="2.222222,2.222222" />
+      <opacity>
+        <kf t="0.122715" v="1.000000" />
+        <kf t="0.006963" v="0.000000" />
+      </opacity>
+    </transform>
+    <gain value="0.000000" />
+    <property name="size" type="vec2" value="440.000000,247.500000" />
+  </shape>
+  <embedScene id="12368046" label="Kelompok dan Buat Mask 2" startTime="2883" endTime="6499" fillType="intrinsic" outTime="3616" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.772124" v="440.000000,550.000000,0.000000" />
+        <kf t="0.845686" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04 0.95 0.72 1.0" />
+        <kf t="0.808905" v="440.000000,36.250000,0.000000" e="cubicBezier 0.27861112 0.0 0.96055555 0.048161745" />
+        <kf t="0.961007" v="440.000000,550.000000,0.000000" />
+        <kf t="0.997788" v="440.000000,36.250000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="3616" fps="60" modifiedTime="0" amver="1028398" ffver="106" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368031" label="Date_A_Live_V-E1-1080p.mp4" startTime="0" endTime="2916" fillType="media" fillImage="content://media/external/images/media/1000209981" speed="0.550000" mediaFillMode="fill" parent="12368035" s=".rect">
+        <transform>
+          <location value="241.500000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+          <property name="strength" type="float">
+            <kf t="0.997257" v="0.150000" />
+            <kf t="0.522977" v="0.000000" />
+          </property>
+        </effect>
+        <gain value="0.000000" />
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368035" label="Nol 1" startTime="0" endTime="2916" mediaFillMode="fill" parent="12368041" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.700274" v="0.000000,0.000000,0.000000" e="cubicBezier 0.07 0.89 0.41 0.83" />
+            <kf t="0.002743" v="611.125000,0.000000,0.000000" />
+          </location>
+          <scale>
+            <kf t="0.700274" v="1.000000,1.000000" e="cubicBezier 0.06583333 0.88529414 0.4088889 0.8279411" />
+            <kf t="0.002743" v="1.800000,1.800000" />
+          </scale>
+          <rotation>
+            <kf t="0.700274" v="0.000000" e="cubicBezier 0.07 0.89 0.41 0.83" />
+            <kf t="0.002743" v="19.756098" />
+          </rotation>
+        </transform>
+      </nullobj>
+      <embedScene id="12368040" label="Kelompok dan Buat Mask 1" startTime="1517" endTime="3615" fillType="intrinsic" outTime="2098" mediaFillMode="fill" parent="12368041">
+        <transform>
+          <pivot value="-38.750000,-245.125000" />
+          <rotation value="-9.878052" />
+        </transform>
+        <fillColor value="#ff000000" />
+        <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2099" fps="60" modifiedTime="0" amver="1028398" ffver="106" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+          <shape id="12368032" label="Date_A_Live_V-E1-1080p.mp4" startTime="0" endTime="2099" fillType="media" fillImage="content://media/external/images/media/1000209982" speed="0.500000" mediaFillMode="fill" s=".rect">
+            <transform>
+              <location value="401.250000,295.625000,0.000000" />
+              <scale value="0.337500,0.337500" />
+              <rotation value="10.975610" />
+            </transform>
+            <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+              <property name="scale" type="float" value="1.000000" />
+              <property name="phase" type="float" value="0.000000" />
+              <property name="mirror" type="bool" value="true" />
+              <property name="vertoffs" type="bool" value="false" />
+              <property name="angle" type="float" value="0.000000" />
+            </effect>
+            <gain value="0.000000" />
+            <property name="size" type="vec2" value="440.000000,247.500000" />
+          </shape>
+          <shape id="12368039" label="Lingkaran 1" startTime="0" endTime="2099" fillType="color" blending="mask" mediaFillMode="fill" s=".circle">
+            <transform>
+              <location value="401.250000,304.875000,0.000000" />
+              <scale>
+                <kf t="0.003811" v="0.010000,0.010000" />
+                <kf t="0.662697" v="1.150000,1.150000" e="cubicBezier 0.42 0.0 0.29416665 0.88198525" />
+                <kf t="0.996189" v="1.650000,1.650000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+              </scale>
+            </transform>
+            <fillColor value="#ff8e5f72" />
+            <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+              <property name="strength" type="float" value="0.720000" />
+            </effect>
+            <property name="size" type="vec2" value="100.000000,100.000000" />
+          </shape>
+        </scene>
+      </embedScene>
+      <nullobj id="12368041" label="Nol 2" startTime="1517" endTime="3616" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.003811" v="440.000000,550.000000,0.000000" />
+            <kf t="0.662697" v="493.125000,2425.500000,0.000000" e="cubicBezier 0.5261111 0.053308822 0.064166665 0.8341912" />
+            <kf t="0.670796" v="493.125000,2425.500000,0.000000" />
+            <kf t="0.996189" v="493.125000,2646.250000,0.000000" e="cubicBezier 0.08 0.89 0.51 0.82" />
+          </location>
+          <scale>
+            <kf t="0.003811" v="1.000000,1.000000" />
+            <kf t="0.662697" v="7.160000,7.160000" e="cubicBezier 0.53 0.05 0.06 0.83" />
+            <kf t="0.670796" v="7.160000,7.160000" />
+            <kf t="0.996189" v="7.780000,7.780000" e="cubicBezier 0.07833333 0.8886029 0.5075 0.8194853" />
+          </scale>
+          <rotation>
+            <kf t="0.003811" v="0.000000" />
+            <kf t="0.662697" v="9.878049" e="cubicBezier 0.53 0.05 0.06 0.83" />
+          </rotation>
+        </transform>
+      </nullobj>
+      <shape id="12368044" label="Прямоугольник 8" startTime="2917" endTime="3616" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#fff38bd2" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368045" label="Persegi panjang 2" startTime="0" endTime="3616" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ff6444a7" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368064" label="Kelompok dan Buat Mask 1" startTime="6500" endTime="7265" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.206536" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.010458" v="440.000000,88.500000,0.000000" />
+        <kf t="0.816993" v="440.000000,550.000000,0.000000" />
+        <kf t="0.990850" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="765" fps="60" modifiedTime="0" amver="1028398" ffver="106" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368050" label="6-10x-RIFE-RIFE4.6-239.8fps.mp4" startTime="0" endTime="765" fillType="media" fillVideo="content://media/external/video/media/1000179751" outTime="306" speed="0.400000" mediaFillMode="fill" parent="12368051" s=".rect">
+        <transform>
+          <location value="518.125000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368051" label="Nol 1" startTime="0" endTime="765" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.990850" v="188.500000,550.000000,0.000000" e="cubicBezier 0.03694444 1.0 0.46916667 0.95419115" />
+            <kf t="0.010458" v="641.625000,550.000000,0.000000" />
+          </location>
+          <scale>
+            <kf t="0.990850" v="1.000000,1.000000" e="cubicBezier 0.04 1.0 0.47 0.95" />
+            <kf t="0.010458" v="1.800000,1.800000" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368054" label="Прямоугольник 8" startTime="0" endTime="765" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#fff38bd2" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368063" label="Persegi panjang 4" startTime="0" endTime="765" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ff7599e4" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368066" label="Kelompok dan Buat Mask 3" startTime="7266" endTime="7999" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.206003" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009550" v="440.000000,88.500000,0.000000" />
+        <kf t="0.815825" v="440.000000,550.000000,0.000000" />
+        <kf t="0.990450" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="733" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368052" label="11-10x-RIFE-RIFE4.6-239.8fps.mp4" startTime="0" endTime="733" fillType="media" fillVideo="content://media/external/video/media/1000179763" outTime="96" mediaFillMode="fill" parent="12368053" s=".rect">
+        <transform>
+          <location value="-97.375000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="0.000000" v="0.309686" />
+          <kf t="99050000.000000" v="0.077422" e="cubicBezier 0.0 1.0 1.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368053" label="Nol 2" startTime="0" endTime="733" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.012278" v="440.000000,550.000000,0.000000" />
+            <kf t="0.989086" v="459.125000,675.875000,0.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+          </location>
+          <scale>
+            <kf t="0.012278" v="0.700000,0.700000" />
+            <kf t="0.989086" v="1.400000,1.400000" e="cubicBezier 0.053055555 0.96433824 0.44277778 0.8580882" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368055" label="Persegi panjang 3" startTime="0" endTime="733" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffba687a" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368065" label="Persegi panjang 4" startTime="0" endTime="733" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ff438fc7" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368068" label="Kelompok dan Buat Mask 4" startTime="8000" endTime="8749" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.205607" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009346" v="440.000000,88.500000,0.000000" />
+        <kf t="0.815754" v="440.000000,550.000000,0.000000" />
+        <kf t="0.990654" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="749" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368060" label="12-10x-RIFE-RIFE4.6-239.7602fps_1.mp4" startTime="0" endTime="749" fillType="media" fillVideo="content://media/external/video/media/1000179764" inTime="183" outTime="295" mediaFillMode="fill" parent="12368061" s=".rect">
+        <transform>
+          <location value="59.750000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="183000000.000000" v="0.445928" />
+          <kf t="298066656.000000" v="0.089186" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368061" label="Nol 3" startTime="0" endTime="749" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale>
+            <kf t="0.989319" v="1.000000,1.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.010681" v="1.800000,1.800000" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368062" label="Persegi panjang 3" startTime="0" endTime="733" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffba687a" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368067" label="Persegi panjang 4" startTime="0" endTime="749" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffe658e0" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368112" label="Kelompok dan Buat Mask 5" startTime="8750" endTime="9515" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.205229" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009150" v="440.000000,88.500000,0.000000" />
+        <kf t="0.815686" v="440.000000,550.000000,0.000000" />
+        <kf t="0.989542" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="765" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368075" label="5-10x-RIFE-RIFE4.6-239.7602fps.mp4" startTime="0" endTime="765" fillType="media" fillVideo="content://media/external/video/media/1000179783" inTime="150" outTime="251" mediaFillMode="fill" parent="12368076" s=".rect">
+        <transform>
+          <location value="40.375000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="158000000.000000" v="0.528105" />
+          <kf t="265963040.000000" v="0.079216" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368076" label="Nol 1" startTime="0" endTime="765" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale>
+            <kf t="0.010458" v="0.700000,0.700000" />
+            <kf t="0.990850" v="1.400000,1.400000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368102" label="Persegi panjang 3" startTime="0" endTime="765" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368111" label="Persegi panjang 4" startTime="0" endTime="765" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ff79f360" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368114" label="Kelompok dan Buat Mask 6" startTime="9516" endTime="10215" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.204578" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.008584" v="440.000000,88.500000,0.000000" />
+        <kf t="0.815451" v="440.000000,550.000000,0.000000" />
+        <kf t="0.989986" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="699" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368077" label="13-10x-RIFE-RIFE4.6-239.7602fps.mp4" startTime="0" endTime="698" fillType="media" fillVideo="content://media/external/video/media/1000179767" inTime="16" outTime="167" mediaFillMode="fill" parent="12368078" s=".rect">
+        <transform>
+          <location value="-307.250000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="25000000.000000" v="0.719599" />
+          <kf t="182000000.000000" v="0.143920" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368078" label="Nol 2" startTime="0" endTime="699" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale>
+            <kf t="0.989986" v="1.000000,1.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.012876" v="1.800000,1.800000" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368103" label="Persegi panjang 3 Copy" startTime="0" endTime="699" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368113" label="Persegi panjang 3" startTime="0" endTime="699" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ff7696cd" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368116" label="Kelompok dan Buat Mask 7" startTime="10216" endTime="10966" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.205333" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009333" v="440.000000,88.500000,0.000000" />
+        <kf t="0.814667" v="440.000000,550.000000,0.000000" />
+        <kf t="0.989333" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="750" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368081" label="18-10x-RIFE-RIFE4.6-239.7602fps.mp4" startTime="0" endTime="750" fillType="media" fillVideo="content://media/external/video/media/1000179771" outTime="116" mediaFillMode="fill" parent="12368082" s=".rect">
+        <transform>
+          <location value="27.625000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="9000000.000000" v="0.682243" />
+          <kf t="116018184.000000" v="0.068224" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368082" label="Nol 3" startTime="0" endTime="749" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.990654" v="440.000000,550.000000,0.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.012016" v="242.125000,550.000000,0.000000" />
+          </location>
+          <scale>
+            <kf t="0.990654" v="1.200000,1.200000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.012016" v="0.800000,0.800000" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368104" label="Persegi panjang 3 Copy 2" startTime="0" endTime="749" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368115" label="Persegi panjang 3" startTime="0" endTime="749" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffcfecf0" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368118" label="Kelompok dan Buat Mask 8" startTime="10966" endTime="11718" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.204787" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009309" v="440.000000,88.500000,0.000000" />
+        <kf t="0.815160" v="440.000000,550.000000,0.000000" />
+        <kf t="0.989362" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="752" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368083" label="7-10x-RIFE-RIFE4.6-239.7602fps_1.mp4" startTime="0" endTime="752" fillType="media" fillVideo="content://media/external/video/media/1000179766" outTime="116" mediaFillMode="fill" parent="12368084" s=".rect">
+        <transform>
+          <location value="244.375000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="9000000.000000" v="0.534045" />
+          <kf t="116063040.000000" v="0.080107" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368084" label="Nol 4" startTime="0" endTime="749" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale>
+            <kf t="0.990654" v="1.000000,1.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.012016" v="1.600000,1.600000" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368105" label="Persegi panjang 3 Copy 3" startTime="0" endTime="749" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368117" label="Persegi panjang 3" startTime="0" endTime="749" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffd6b667" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368120" label="Kelompok dan Buat Mask 9" startTime="11716" endTime="12465" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.204272" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009346" v="440.000000,88.500000,0.000000" />
+        <kf t="0.814419" v="440.000000,550.000000,0.000000" />
+        <kf t="0.989319" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="749" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368087" label="23-10x-RIFE-RIFE4.6-239.7602fps.mp4" startTime="0" endTime="735" fillType="media" fillVideo="content://media/external/video/media/1000179760" outTime="129" mediaFillMode="fill" parent="12368088" s=".rect">
+        <transform>
+          <location value="-154.500000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="0.000000" v="0.457026" />
+          <kf t="133100000.000000" v="0.114256" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368088" label="Nol 5" startTime="0" endTime="733" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.012278" v="718.250000,550.000000,0.000000" />
+            <kf t="0.989086" v="451.250000,550.000000,0.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+          </location>
+        </transform>
+      </nullobj>
+      <shape id="12368106" label="Persegi panjang 3 Copy 4" startTime="0" endTime="749" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368119" label="Persegi panjang 3" startTime="0" endTime="733" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#fff7ea52" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368122" label="Kelompok dan Buat Mask 10" startTime="12450" endTime="13200" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.205333" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009333" v="440.000000,88.500000,0.000000" />
+        <kf t="0.814667" v="440.000000,550.000000,0.000000" />
+        <kf t="0.989333" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="750" fps="60" modifiedTime="0" amver="1028398" ffver="106" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368091" label="6-10x-RIFE-RIFE4.6-239.8fps_1.mp4" startTime="0" endTime="750" fillType="media" fillVideo="content://media/external/video/media/1000179728" inTime="25" outTime="212" speed="0.250000" mediaFillMode="fill" parent="12368092" s=".rect">
+        <transform>
+          <location value="54.000000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368092" label="Nol 6" startTime="0" endTime="749" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.989319" v="440.000000,550.000000,0.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.010681" v="145.500000,550.000000,0.000000" />
+          </location>
+          <scale>
+            <kf t="0.010681" v="1.000000,1.000000" />
+            <kf t="0.989319" v="1.400000,1.400000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368107" label="Persegi panjang 3 Copy 5" startTime="0" endTime="749" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368121" label="Persegi panjang 3" startTime="0" endTime="749" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb7f076" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368124" label="Kelompok dan Buat Mask 11" startTime="13200" endTime="13916" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.205307" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.008380" v="440.000000,88.500000,0.000000" />
+        <kf t="0.815642" v="440.000000,550.000000,0.000000" />
+        <kf t="0.990223" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="716" fps="60" modifiedTime="0" amver="1028398" ffver="106" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368094" label="8-10x-RIFE-RIFE4.6-239.7602fps_2.mp4" startTime="0" endTime="716" fillType="media" fillVideo="content://media/external/video/media/1000179738" outTime="286" speed="0.400000" mediaFillMode="fill" parent="12368095" s=".rect">
+        <transform>
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368095" label="Nol 7" startTime="0" endTime="715" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale>
+            <kf t="0.990210" v="1.000000,1.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.011189" v="1.600000,1.600000" />
+          </scale>
+        </transform>
+      </nullobj>
+      <shape id="12368108" label="Persegi panjang 3 Copy 6" startTime="0" endTime="715" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.047552" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368123" label="Persegi panjang 3" startTime="0" endTime="715" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffe8aaa3" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368126" label="Kelompok dan Buat Mask 12" startTime="13916" endTime="14684" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.204427" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.009115" v="440.000000,88.500000,0.000000" />
+        <kf t="0.815104" v="440.000000,550.000000,0.000000" />
+        <kf t="0.989583" v="440.000000,88.375000,0.000000" e="cubicBezier 0.28 0.0 0.96 0.05" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="768" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368097" label="13-10x-RIFE-RIFE4.6-239.8fps.mp4" startTime="0" endTime="768" fillType="media" fillVideo="content://media/external/video/media/1000179740" outTime="96" mediaFillMode="fill" parent="12368098" s=".rect">
+        <transform>
+          <location value="-96.875000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="0.000000" v="0.340731" />
+          <kf t="98933328.000000" v="0.068146" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368098" label="Nol 8" startTime="0" endTime="766" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.990862" v="440.000000,550.000000,0.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.011749" v="738.875000,550.000000,0.000000" />
+          </location>
+        </transform>
+      </nullobj>
+      <shape id="12368109" label="Persegi panjang 3 Copy 5" startTime="0" endTime="749" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368125" label="Persegi panjang 3" startTime="0" endTime="766" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffc87fe2" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <embedScene id="12368128" label="Kelompok dan Buat Mask 13" startTime="14683" endTime="15482" fillType="intrinsic" mediaFillMode="fill">
+    <transform>
+      <location>
+        <kf t="0.205257" v="440.000000,550.000000,0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.008761" v="440.000000,88.500000,0.000000" />
+        <kf t="0.814768" v="440.000000,550.000000,0.000000" />
+      </location>
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.motionblur4" locallyApplied="true">
+      <property name="tune" type="float" value="1.500000" />
+      <property name="usePos" type="bool" value="true" />
+      <property name="useScale" type="bool" value="true" />
+      <property name="useAngle" type="bool" value="true" />
+    </effect>
+    <scene title="" width="880" height="1100" exportWidth="880" exportHeight="1100" precompose="dynamicResolution" bgcolor="#00000000" totalTime="799" fps="60" modifiedTime="0" amver="1028398" ffver="108" am="com.alightcreative.motion/5.0.272.1028398" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="12368100" label="15-10x-RIFE-RIFE4.6-239.8fps_1.mp4" startTime="0" endTime="799" fillType="media" fillVideo="content://media/external/video/media/1000179743" inTime="150" outTime="279" mediaFillMode="fill" parent="12368101" s=".rect">
+        <transform>
+          <location value="-9.750000,0.000000,0.000000" />
+          <scale value="2.222222,2.222222" />
+        </transform>
+        <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <speedMap>
+          <kf t="150000000.000000" v="0.484355" />
+          <kf t="282000000.000000" v="0.096871" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        </speedMap>
+        <property name="size" type="vec2" value="440.000000,247.500000" />
+      </shape>
+      <nullobj id="12368101" label="Nol 9" startTime="0" endTime="799" mediaFillMode="fill" type="perspective">
+        <transform>
+          <location>
+            <kf t="0.991239" v="440.000000,550.000000,0.000000" e="cubicBezier 0.05 0.96 0.44 0.86" />
+            <kf t="0.010013" v="210.875000,550.000000,0.000000" />
+          </location>
+        </transform>
+      </nullobj>
+      <shape id="12368110" label="Persegi panjang 3 Copy 5" startTime="0" endTime="749" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffb8aae7" />
+        <effect id="com.alightcreative.effects.tile" locallyApplied="false">
+          <property name="scale" type="float" value="1.000000" />
+          <property name="phase" type="float" value="0.000000" />
+          <property name="mirror" type="bool" value="true" />
+          <property name="vertoffs" type="bool" value="false" />
+          <property name="angle" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+          <property name="fill" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fractalwarp4" locallyApplied="false">
+          <property name="mag" type="float">
+            <kf t="1.000000" v="0.000000" e="cubicBezier 0.0 1.0 1.0 1.0" />
+            <kf t="0.000000" v="0.360000" />
+          </property>
+          <property name="scale" type="float" value="1.000000" />
+          <property name="intensity" type="float" value="0.500000" />
+          <property name="screenSpace" type="bool" value="true" />
+          <property name="octaves" type="float" value="2.000000" />
+        </effect>
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="12368127" label="Persegi panjang 3" startTime="0" endTime="799" fillType="color" blending="mask" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location value="440.000000,550.000000,0.000000" />
+          <scale value="4.400000,5.500000" />
+        </transform>
+        <fillColor value="#ffbb9075" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <shape id="12368042" label="Persegi panjang 1" startTime="2666" endTime="3149" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+      <opacity>
+        <kf t="0.465839" v="1.000000" />
+        <kf t="-0.016563" v="0.000000" />
+        <kf t="0.983437" v="0.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ff000000" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368049" startTime="5800" endTime="6499" fillType="color" speed="1.416554" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+      <opacity>
+        <kf t="1.572246" v="0.000000" e="cubicBezier 0.0 0.0 0.37773442 1.0" />
+        <kf t="0.000000" v="0.000000" e="cubicBezier 0.42 0.0 1.0 1.0" />
+        <kf t="1.000000" v="0.505859" />
+      </opacity>
+    </transform>
+    <fillColor value="#ffb4eae2" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="mirror" type="bool" value="true" />
+      <property name="scale" type="float">
+        <kf t="0.000000" v="1.000000" />
+        <kf t="1.000000" v="1.100000" e="cubicBezier 0.42 0.0 1.0 1.0" />
+      </property>
+      <property name="phase" type="float" value="0.000000" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368149" label="quality_restoration_20250420092009859.mp4" startTime="5800" endTime="6499" fillType="media" blending="screen" fillVideo="content://media/external/video/media/1000109621" outTime="699" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="1.045131,1.045131" />
+      <opacity>
+        <kf t="0.702432" v="1.000000" />
+        <kf t="0.988555" v="0.000000" />
+      </opacity>
+    </transform>
+    <property name="size" type="vec2" value="421.000000,550.000000" />
+  </shape>
+  <shape id="12368047" label="Persegi panjang 2" startTime="5600" endTime="6015" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="1.000000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368048" label="Persegi panjang 2 Copy" startTime="5600" endTime="6015" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368069" label="Persegi panjang 2 Copy" startTime="6300" endTime="6715" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368070" label="Persegi panjang 2 Copy 2" startTime="6300" endTime="6715" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368071" label="Persegi panjang 2 Copy" startTime="7066" endTime="7481" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368072" label="Persegi panjang 2 Copy 3" startTime="7066" endTime="7481" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368073" label="Persegi panjang 2 Copy" startTime="7800" endTime="8215" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368074" label="Persegi panjang 2 Copy 4" startTime="7800" endTime="8215" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368129" label="Persegi panjang 2 Copy 4" startTime="8550" endTime="8965" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368130" label="Persegi panjang 2 Copy 5" startTime="8550" endTime="8965" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368131" label="Persegi panjang 2 Copy 4" startTime="9316" endTime="9731" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368132" label="Persegi panjang 2 Copy 6" startTime="9316" endTime="9731" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368133" label="Persegi panjang 2 Copy 6" startTime="10016" endTime="10431" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368134" label="Persegi panjang 2 Copy 7" startTime="10016" endTime="10431" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368135" label="Persegi panjang 2 Copy 6" startTime="10766" endTime="11181" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368136" label="Persegi panjang 2 Copy 8" startTime="10766" endTime="11181" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368137" label="Persegi panjang 2 Copy 6" startTime="11516" endTime="11931" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368138" label="Persegi panjang 2 Copy 9" startTime="11516" endTime="11931" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368139" label="Persegi panjang 2 Copy 6" startTime="12250" endTime="12665" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368140" label="Persegi panjang 2 Copy 10" startTime="12250" endTime="12665" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368141" label="Persegi panjang 2 Copy 6" startTime="13000" endTime="13415" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368142" label="Persegi panjang 2 Copy 11" startTime="13000" endTime="13415" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368143" label="Persegi panjang 2 Copy 6" startTime="13716" endTime="14131" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368144" label="Persegi panjang 2 Copy 12" startTime="13716" endTime="14131" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368145" label="Persegi panjang 2 Copy 6" startTime="14483" endTime="14898" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368146" label="Persegi panjang 2 Copy 13" startTime="14483" endTime="14898" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ffa04973" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float">
+        <kf t="0.501205" v="0.150000" e="cubicBezier 1.0 0.0 1.0 1.0" />
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.019277" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float">
+        <kf t="0.983133" v="0.000000" e="cubicBezier 0.04000002 0.95 0.72 1.0" />
+        <kf t="0.019277" v="0.000000" />
+        <kf t="0.501205" v="0.500000" e="cubicBezier 0.27999997 0.0 0.96 0.050000012" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368147" label="Прямоугольник 5 Copy" startTime="15433" endTime="15482" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.400000,5.500000" />
+    </transform>
+    <fillColor value="#ff858e6a" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.offset" locallyApplied="false">
+      <property name="offset" type="vec2">
+        <kf t="0.183673" v="0.000000,0.000000" />
+        <kf t="0.857143" v="500.000000,0.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+      </property>
+      <property name="feather" type="float" value="0.000000" />
+      <property name="mask" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="false">
+      <property name="exposure" type="float">
+        <kf t="0.183673" v="0.000000" />
+        <kf t="0.857143" v="1.000000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+      </property>
+      <property name="gamma" type="float" value="1.000000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="false">
+      <property name="strength" type="float">
+        <kf t="0.857143" v="0.150000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.183673" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="false">
+      <property name="strength" type="float">
+        <kf t="0.857143" v="0.150000" e="cubicBezier 0.0 0.0 0.0 1.0" />
+        <kf t="0.183673" v="0.000000" />
+      </property>
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="12368150" label="Persegi panjang 3" startTime="0" endTime="765" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="440.000000,550.000000,0.000000" />
+      <scale value="4.604001,5.755000" />
+      <opacity>
+        <kf t="0.990850" v="0.000000" />
+        <kf t="0.010458" v="1.000000" />
+      </opacity>
+    </transform>
+    <fillColor value="#ff000000" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+</scene>
