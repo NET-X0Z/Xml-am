@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scene title="Karakter Preset" width="1080" height="1920" fps="30" bgcolor="#000000">
+  <shape id="1" label="Karakter_Layer" startTime="0" endTime="3000" fillType="color" fillColor="#ff4d6d">
+    <transform>
+      <location value="540.0,960.0,0.0"/>
+      <scale>
+        <keyframe time="0" value="0.85,0.85"/>
+        <keyframe time="500" value="1.05,1.05" easing="cubicBezier(0.22,1.0,0.36,1.0)"/>
+        <keyframe time="1000" value="1.0,1.0" easing="cubicBezier(0.4,0.0,0.2,1.0)"/>
+      </scale>
+      <rotation value="0.0"/>
+    </transform>
+  </shape>
+</scene>
